@@ -24,6 +24,7 @@ If you have a GitHub account, you can edit this file on GitHub: [Edit README](ht
 | 102PF | 102 Petty France | | London headquarters of the Ministry of Justice |
 | 10SC | 10 South Colonnade | | London Government hub |
 | 1LS/2LS/3LS | 1st, 2nd or 3rd Line Support | | |
+| 2MS | 2 Marsham Street | | Future London headquarters of the Ministry of Justice |
 | A&A | Advice and assistance | | The legal aid means test in the crime context has slightly different rules depending on whether it is to pay for 'advice and assistance' (A&A) or 'advocacy assistance' (AA) |
 | A&CA | Audit & Corporate Assurance | | Internal Audit & Standards Audit Unit - See GIAA |
 | A&O | Accommodation and Occupancy (also known as *AO*) | | A table of data, extracted from the NOMIS database providing a row per prisoner, including basic personal details and their location |
