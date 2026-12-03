@@ -919,6 +919,7 @@ sentences of over 1 day will be subject to spend a minimum of 12 months supervis
 | PPD | Project & Program Delivery | | |
 | PPE | Personal Protective Equipment | | |
 | PPI | Payment Protection Insurance | | Insurance product that provided insurance to borrowers, if unable to repay for unforeseen reasons |
+| PPiP | Public Protection in Prisons | | |
 | PPM | Project & Program Management | | |
 | PPMHG | Public Protection and Mental Health Group  | | Formally PPU - Public Protection Unit |
 | PPO | Prison and Probation Ombudsman | | The Prison and Probation Ombudsman carries out independent investigations into deaths and complaints in custody. |
