@@ -567,6 +567,7 @@ If you have a GitHub account, you can edit this file on GitHub: [Edit README](ht
 | JAIU | Justice AI Unit | | |
 | JC | Justices' clerk | | Legally-trained member of staff in a magistrates' court, who advises the mags (who are volunteers) on tricky questions about the law. |
 | JCHR | Joint Committee on Human Rights | | |
+| JDDS | Justice Digital, Data & Science | https://justiceuk.sharepoint.com/sites/jddscentral | |
 | JES | Job Evaluation Scheme | | |
 | JETS | Juvenile Enhanced Thinking Skills | | General Offending Programme |
 | JHA | Justice and Home Affairs | | One of the policy areas of the Council of the European Union |
@@ -1208,7 +1209,8 @@ sentences of over 1 day will be subject to spend a minimum of 12 months supervis
 | UAL | Unlawfully At Large | | |
 | UAT | User Acceptance Test | | |
 | UC | Universal Credit | | |
-| UCPD | User Centred Policy Design | | |
+| UCD | User Centred Design | | An iterative design approach that puts real users, their needs, and their workflows at the center of every stage of product or service creation. |
+| UCPD | User Centred Policy Design | |  |
 | UI | User Interface | | |
 | UKTI | UK Trade & Investment | | |
 | UoF | Use of Force | | | Now also a Digital Service that replaces the paper based documents for recording incidents where staff had to get "hands on" a prisoner. |
