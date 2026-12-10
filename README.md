@@ -877,6 +877,7 @@ sentences of over 1 day will be subject to spend a minimum of 12 months supervis
 | PIA | Privacy Impact Assessment | | |
 | PIAC | Prisoner's Information & Activities Committee | | Meets with the SMT every Thursday at 12:30pm |
 | PIC | Performance Improvement Co-ordinator | | |
+| PICS | Prisoner Integrated Communications Service | | The PICS project has been initiated by MoJ Justice Digital Technology Strategic Initiatives, to design, procure, and successfully transition to a new, modern service prior to the expiry of the BT PIN Phone contract, ensuring continuity of this critical service./>
 | PID | Project Initiation Document | | |
 | PIMS | Provider Interaction Management System | | |
 | PIO | Police Intelligence Officer | | |
