@@ -15,3 +15,7 @@ updates:
     schedule:
       interval: "daily"
       time: "09:00" # UTC
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action/*"
