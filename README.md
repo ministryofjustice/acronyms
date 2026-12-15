@@ -969,6 +969,7 @@ sentences of over 1 day will be subject to spend a minimum of 12 months supervis
 | Q&A | Questions & Answers | | |
 | QA | Quality Assurance | | |
 | QAT | Quality Assurance Testing | | |
+| QE | Quality Engineering | | |
 | Qlikview | Third Party Business Intelligence software | | |
 | QPC | Quantum Principal Contact | | |
 | QUANTUM | Prison Service IT System | | |
